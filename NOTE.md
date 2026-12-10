@@ -50,6 +50,7 @@ ln -s $DOTFILES/agent/claude/agents/review-qa-page ~/.claude/agents/
 ln -s $DOTFILES/agent/claude/skills/prompt-interview ~/.claude/skills/
 ln -s $DOTFILES/agent/claude/skills/repo-page ~/.claude/skills/
 ln -s $DOTFILES/agent/claude/skills/issue-refinement ~/.claude/skills/
+ln -s $DOTFILES/agent/claude/skills/headless-gpu ~/.claude/skills/
 $DOTFILES/agent/claude/build-settings.sh --dry-run
 $DOTFILES/agent/claude/build-settings.sh --write
 ```
